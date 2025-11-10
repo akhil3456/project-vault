@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ProjectVault - Student Project Repository - Showcase and discover amazing student projects">
+    <title>ProjectVault - Student Project Repository</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">ProjectVault</a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="submit.html" class="nav-link">Submit</a></li>
+                <li><a href="search.html" class="nav-link">Search</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Welcome to ProjectVault</h1>
+            <p class="hero-subtitle fade-in-delay">Your Gateway to Amazing Student Projects</p>
+            <div class="hero-buttons fade-in-delay-2">
+                <a href="gallery.html" class="btn btn-primary">Explore Projects</a>
+                <a href="submit.html" class="btn btn-primary">Submit Your Project</a>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0 C150,100 350,0 600,50 C850,100 1050,0 1200,50 L1200,120 L0,120 Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What is ProjectVault?</h2>
+                <p class="section-description">
+                    ProjectVault is a comprehensive platform where students can showcase their innovative projects, 
+                    discover inspiring work from peers, and build a portfolio of their achievements.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Showcase Projects</h3>
+                    <p>Display your best work and build your professional portfolio</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Discover Ideas</h3>
+                    <p>Explore projects from students across different departments and years</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3>Get Inspired</h3>
+                    <p>Find inspiration for your next project or assignment</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Connect</h3>
+                    <p>Connect with fellow students and collaborate on projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Projects Preview -->
+    <section class="projects-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Recent Projects</h2>
+                <a href="gallery.html" class="view-all-link">View All →</a>
+            </div>
+            <div class="projects-grid" id="recentProjects">
+                <!-- Projects will be dynamically loaded here -->
+                <p class="no-projects">No projects yet. <a href="submit.html">Be the first to submit!</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ProjectVault</h3>
+                    <p>Empowering students to showcase their creativity and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="submit.html">Submit Project</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="search.html">Search Projects</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ProjectVault. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
